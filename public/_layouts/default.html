@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102a22">
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <title>{{ page.title | default: site.title | escape }} | Mama Africa</title>
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="{{ '/' | relative_url }}">MAMA AFRICA <span>LEGAL CENTRE</span></a>
+    <nav aria-label="Legal pages">
+      <a href="{{ '/terms-of-service/' | relative_url }}">Terms</a>
+      <a href="{{ '/privacy-policy/' | relative_url }}">Privacy</a>
+      <a href="{{ '/community-standards/' | relative_url }}">Community</a>
+      <a href="{{ '/account-deletion/' | relative_url }}">Account deletion</a>
+    </nav>
+  </header>
+  <main class="container">
+    {% if page.draft_notice %}
+    <div class="notice" role="note"><strong>Draft for review.</strong> This document is not yet approved or effective. Do not rely on it as a final legal policy.</div>
+    {% endif %}
+    <article class="document">
+      <h1>{{ page.title | escape }}</h1>
+      {{ content }}
+    </article>
+  </main>
+  <footer class="site-footer">
+    <p><strong>Mama Africa</strong> · One Mother. One People. One Africa.</p>
+    <p>Legal and privacy enquiries: <a href="mailto:info@darchums.com">info@darchums.com</a></p>
+    <p>Proposed operator: DARCHUMS GLOBAL AI GROUP. Registered entity details are to be verified.</p>
+  </footer>
+</body>
+</html>
