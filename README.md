@@ -31,6 +31,22 @@ The product owner has identified **DARCHUMS GLOBAL AI GROUP** as the intended op
 
 Do not invent or infer any of these particulars.
 
+## Public legal website
+
+The user-facing site is built from the `public/` directory using Jekyll and GitHub Pages. The Pages workflow is `.github/workflows/pages.yml`.
+
+Planned project-site URL after GitHub Pages is enabled and the branch is published:
+
+- Home: https://dax2016.github.io/MamaAfrica-legal/
+- Terms: https://dax2016.github.io/MamaAfrica-legal/terms-of-service/
+- Privacy: https://dax2016.github.io/MamaAfrica-legal/privacy-policy/
+- Community Standards: https://dax2016.github.io/MamaAfrica-legal/community-standards/
+- Account deletion: https://dax2016.github.io/MamaAfrica-legal/account-deletion/
+
+These are planned URLs, not yet verified live. In GitHub repository Settings → Pages, select **GitHub Actions** as the build and deployment source. Merge the prepared branch to `main` when reviewed, or allow the feature-branch workflow to deploy after Pages has been enabled. Verify every URL over HTTPS before adding it to the Android app or Google Play Console.
+
+Public contact for legal, privacy, support and account-deletion requests: **info@darchums.com**.
+
 ## Repository structure
 
 - `public/` — user-facing terms, notices and policies.
