@@ -1,3 +1,9 @@
+---
+layout: default
+title: Privacy Policy
+description: How Mama Africa collects, uses, shares and protects personal information.
+draft_notice: true
+---
 # Mama Africa — Privacy Policy
 
 **Document ID:** MA-PRIVACY  
@@ -13,7 +19,7 @@
 
 The proposed operator and responsible party is DARCHUMS GLOBAL AI GROUP (**Mama Africa**, **we**, **us**). Its full registered legal name, legal form, registration number, registered and physical address, address for service, and privacy contact must be inserted before publication: **[OPERATOR DETAILS REQUIRED]**.
 
-For privacy enquiries, contact: **[PRIVACY EMAIL REQUIRED]**. The designated Information Officer and registration status must be confirmed and published where required.
+For privacy enquiries, contact: **info@darchums.com**. The designated Information Officer and registration status must be confirmed and published where required. For privacy enquiries, contact info@darchums.com.
 
 ## 2. Scope
 
@@ -98,7 +104,7 @@ If a security compromise occurs, we will investigate, mitigate and notify the In
 
 Subject to applicable law and lawful exceptions, you may request access to, correction of, deletion of, restriction of or objection to certain processing of your personal information; withdraw consent; complain to the relevant regulator; and exercise any additional rights provided by local law.
 
-To submit a request, contact **[PRIVACY EMAIL REQUIRED]** or use the in-app Privacy Centre when available. We may need to verify your identity and clarify the request. We will respond within the period required by applicable law and explain any lawful refusal or limitation. Requests are not automatically granted where retention is legally required or another lawful exception applies.
+To submit a request, contact **info@darchums.com** or use the in-app Privacy Centre when available. We may need to verify your identity and clarify the request. We will respond within the period required by applicable law and explain any lawful refusal or limitation. Requests are not automatically granted where retention is legally required or another lawful exception applies.
 
 South Africa residents may contact the Information Regulator: https://inforegulator.org.za/. Users in other countries may contact their competent local regulator.
 
@@ -126,8 +132,8 @@ Proposed responsible party: DARCHUMS GLOBAL AI GROUP
 Full registered legal name/form: [TO COMPLETE]  
 Registration number and jurisdiction: [TO COMPLETE]  
 Registered / physical / service address: [TO COMPLETE]  
-Privacy email: [TO COMPLETE]  
+Privacy email: info@darchums.com  
 Information Officer: [NAME AND CONTACT — TO COMPLETE]  
-Support email: [TO COMPLETE]
+Support email: info@darchums.com
 
 **Document history:** 0.1-draft — product-aligned initial draft; data inventory, vendor map, retention schedule, transfer assessment and legal approval outstanding.
