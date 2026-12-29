@@ -19,7 +19,7 @@ draft_notice: true
 
 The proposed operator and responsible party is DARCHUMS GLOBAL AI GROUP (**Mama Africa**, **we**, **us**). Its full registered legal name, legal form, registration number, registered and physical address, address for service, and privacy contact must be inserted before publication: **[OPERATOR DETAILS REQUIRED]**.
 
-For privacy enquiries, contact: **info@darchums.com**. The designated Information Officer and registration status must be confirmed and published where required. For privacy enquiries, contact info@darchums.com.
+For privacy enquiries, contact: **info@darchums.com**. The designated Information Officer and registration status must be confirmed and published where required.
 
 ## 2. Scope
 
