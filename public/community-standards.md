@@ -50,7 +50,7 @@ We aim to consider severity, context, repeat behaviour, credible risk and applic
 
 ## 9. Appeals
 
-Appeal through the in-app route where available or email **info@darchums.com** with the decision reference and relevant explanation. We aim to acknowledge appeals within a reasonable period. Any statutory deadlines take precedence. Include the decision reference and relevant explanation. We will review where practicable by a person not responsible for the original decision, subject to staffing, safety and legal constraints.
+Appeal through the in-app route where available or email **info@darchums.com** with the decision reference and relevant explanation. We aim to acknowledge appeals within a reasonable period. Any statutory deadlines take precedence. We will review where practicable by a person not responsible for the original decision, subject to staffing, safety and legal constraints.
 
 ## 10. Transparency and updates
 
