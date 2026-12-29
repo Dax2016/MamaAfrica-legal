@@ -19,9 +19,6 @@
     </nav>
   </header>
   <main class="container">
-    {% if page.draft_notice %}
-    <div class="notice" role="note"><strong>Draft for review.</strong> This document is not yet approved or effective. Do not rely on it as a final legal policy.</div>
-    {% endif %}
     <article class="document">
       <h1>{{ page.title | escape }}</h1>
       {{ content }}
