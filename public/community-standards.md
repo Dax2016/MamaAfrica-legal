@@ -1,3 +1,9 @@
+---
+layout: default
+title: Community Standards
+description: Safety and conduct rules for the Mama Africa community.
+draft_notice: true
+---
 # Mama Africa — Community Standards
 
 **Document ID:** MA-COMMUNITY  
@@ -44,10 +50,10 @@ We aim to consider severity, context, repeat behaviour, credible risk and applic
 
 ## 9. Appeals
 
-Appeal through **[MODERATION APPEALS EMAIL / IN-APP ROUTE TO COMPLETE]** within **[TIME PERIOD TO SET]**. Include the decision reference and relevant explanation. We will review where practicable by a person not responsible for the original decision, subject to staffing, safety and legal constraints.
+Appeal through the in-app route where available or email **info@darchums.com** with the decision reference and relevant explanation. We aim to acknowledge appeals within a reasonable period. Any statutory deadlines take precedence. Include the decision reference and relevant explanation. We will review where practicable by a person not responsible for the original decision, subject to staffing, safety and legal constraints.
 
 ## 10. Transparency and updates
 
 We will maintain internal moderation records, escalation rules, response targets and periodic transparency reporting appropriate to the platform's scale and legal obligations. These Standards may be updated with notice where appropriate.
 
-**Operational blockers:** publish contact and appeal routes; implement report categories and moderation queue; train reviewers; define evidence retention and law-enforcement escalation; implement repeat-offender and child-safety escalation procedures.
+**Operational readiness:** the contact route is info@darchums.com. Before launch, verify that reports are monitored, moderation cases are assigned, appeals are tracked, evidence-retention rules are documented, and child-safety escalation procedures are staffed.
