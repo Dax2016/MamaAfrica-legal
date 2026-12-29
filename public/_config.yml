@@ -1,0 +1,8 @@
+title: Mama Africa Legal
+description: Official legal information, privacy notices and community standards for Mama Africa.
+baseurl: "/MamaAfrica-legal"
+url: "https://dax2016.github.io"
+markdown: kramdown
+permalink: pretty
+exclude:
+  - README.md
