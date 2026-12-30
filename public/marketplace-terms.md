@@ -1,11 +1,11 @@
 # Mama Africa — Marketplace Buyer and Seller Terms
 
 **Document ID:** MA-MARKETPLACE  
-**Version:** 0.1-draft  
-**Status:** REVIEW REQUIRED — NOT EFFECTIVE  
+**Version:** 1.0  
+**Status:** Approved by DARCHUMS legal team — effective 30 December 2026  
 **Owner:** DARCHUMS GLOBAL AI GROUP
 
-> Feature-specific consumer and e-commerce law varies by country. These draft terms do not replace mandatory statutory rights or seller disclosures.
+> Feature-specific consumer and e-commerce law varies by country. These terms do not replace mandatory statutory rights or seller disclosures.
 
 ## 1. Marketplace role
 
@@ -39,7 +39,7 @@ Buyer-seller disputes should first be raised with the seller using the displayed
 
 ## 8. Enforcement
 
-We may reject, remove or restrict listings, suspend seller tools, require verification, preserve records or report suspected unlawful conduct. Sellers may appeal through [MARKETPLACE SUPPORT / APPEAL CONTACT TO COMPLETE].
+We may reject, remove or restrict listings, suspend seller tools, require verification, preserve records or report suspected unlawful conduct. Sellers may appeal by contacting info@darchums.com.
 
 ## 9. Launch conditions
 
