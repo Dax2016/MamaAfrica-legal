@@ -1,14 +1,14 @@
 # Mama Africa — Age Eligibility and Child Safety Policy
 
 **Document ID:** MA-CHILD-SAFETY  
-**Version:** 1.0  
+**Version:** 1.1  
 **Status:** Approved by DARCHUMS legal team — effective 30 December 2026
 
 ## 1. Initial eligibility position
 
-Mama Africa's initial release is intended for adults aged 18 or older. This is a product eligibility rule and not a statement that every country legally requires an 18-year minimum.
+Mama Africa's initial release is limited to adults aged 18 or older. Registration requires an explicit self-attestation that the user meets this threshold. Mama Africa does not request a date of birth solely for this self-attestation. This is a product eligibility rule and not a statement that every country legally requires an 18-year minimum.
 
-Do not knowingly allow a person below the approved minimum age to create or maintain an account. Do not collect more age-verification information than is necessary.
+Do not knowingly allow a person below the approved minimum age to create or maintain an account. The registration service rejects accounts unless the user confirms they are at least 18. If credible information indicates that an account holder is underage, restrict the account and review it under the child-safety process. Do not collect more age-verification information than is necessary.
 
 ## 2. If a child is identified
 
@@ -27,7 +27,7 @@ Emergency danger: contact the relevant local emergency service or child-protecti
 
 ## 5. Safeguarding controls
 
-- Approve age threshold and countries.
-- Implement age assurance and underage account handling.
+- [x] Product owner approved an adult-only minimum age of 18 for the initial release.
+- [x] Registration enforces an explicit 18+ self-attestation and records the confirmation timestamp. Additional age-assurance controls may be added if risk or local law requires them.
 - Establish trained safeguarding escalation and documented response times.
 - Complete child-focused risk assessment before any minor-accessible feature.
