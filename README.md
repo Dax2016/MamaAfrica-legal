@@ -5,7 +5,7 @@
 **Repository:** https://github.com/Dax2016/MamaAfrica-legal  
 **Status:** Public policy set approved by DARCHUMS legal team on 30 December 2026  
 **Policy baseline:** 30 December 2026  
-**Initial jurisdictional baseline:** Republic of South Africa, with additional country schedules required before launch in each market.
+**Initial jurisdictional baseline:** Republic of South Africa. Country-specific rules are tracked as Mama Africa enables additional markets and regulated features; this does not imply a blanket external-approval requirement.
 
 ## Purpose
 
