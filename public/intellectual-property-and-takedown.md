@@ -1,3 +1,8 @@
+---
+title: "Intellectual Property and Takedown"
+permalink: /intellectual-property-and-takedown/
+---
+
 # Mama Africa — Intellectual Property and Notice-and-Takedown Policy
 
 **Document ID:** MA-IP  
