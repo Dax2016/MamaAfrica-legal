@@ -1,3 +1,8 @@
+---
+title: "Privacy Policy"
+permalink: /privacy-policy/
+---
+
 # Mama Africa — Privacy Policy
 
 **Document ID:** MA-PRIVACY  
