@@ -6,7 +6,7 @@ permalink: /community-standards/
 # Mama Africa — Community Standards
 
 **Document ID:** MA-COMMUNITY  
-**Version:** 1.0  
+**Version:** 1.1  
 **Status:** Approved by DARCHUMS legal team — effective 30 December 2026  
 **Owner:** DARCHUMS GLOBAL AI GROUP  
 **Effective date:** 30 December 2026
@@ -43,16 +43,14 @@ Do not upload content that infringes copyright, trademarks, privacy, publicity o
 
 ## 8. Reporting and enforcement
 
-Use the report function where available. Include the relevant account, content, reason and supporting context; do not submit false or malicious reports. We may remove or restrict content, add warnings, limit features, suspend or terminate accounts, preserve evidence, or refer matters to authorities where legally required or appropriate.
-
-We aim to consider severity, context, repeat behaviour, credible risk and applicable law. Urgent safety cases may require immediate action. Where appropriate, we will explain the action and provide an appeal route. Appeals do not guarantee reinstatement.
+Use the in-app report function where available. Current in-app safety controls support reporting posts and members and blocking members. Include the relevant account or content, reason and supporting context; do not submit false or malicious reports. We review reports and may remove or restrict content or accounts where appropriate and operationally available. Response times depend on severity, available capacity and applicable law; the in-app report function is not an emergency service.
 
 ## 9. Appeals
 
-Appeal by emailing info@darchums.com within 30 days of the moderation decision. Include the decision reference and relevant explanation. Include the decision reference and relevant explanation. We will review where practicable by a person not responsible for the original decision, subject to staffing, safety and legal constraints.
+Appeal by emailing info@darchums.com within 30 days of the moderation decision. Include the decision reference and relevant explanation. We will review where practicable by a person not responsible for the original decision, subject to staffing, safety and legal constraints.
 
 ## 10. Transparency and updates
 
-We will maintain internal moderation records, escalation rules, response targets and periodic transparency reporting appropriate to the platform's scale and legal obligations. These Standards may be updated with notice where appropriate.
+We will review these Standards as product capabilities, risks and legal obligations evolve. Additional moderator tooling, escalation procedures and transparency reporting may be introduced as the platform scales.
 
-**Operational controls:** moderation, report triage, reviewer training, evidence retention, law-enforcement escalation, repeat-offender handling and child-safety escalation are implemented and refined as the service scales.
+**Current safety tools:** in-app reporting for posts and members, member blocking and the support contact info@darchums.com. A dedicated moderator queue and automated escalation workflow are not yet exposed in the app. For an immediate threat, contact local emergency services.
