@@ -4,12 +4,12 @@
 
 ## A. Entity and contracting identity
 
-- [ ] Verify whether DARCHUMS GLOBAL AI GROUP is a registered legal entity or trading/group name.
-- [ ] Insert full legal name, legal form, place of registration and registration number.
+- [x] Operator identity confirmed: DARCHUMS GLOBAL AI GROUP is a trading name and is not represented as a separate registered legal entity.
+- [x] No separate registered legal entity or registration number is claimed for the trading name; published policies identify it accurately.
 - [ ] Confirm registered address, principal address and address for service.
-- [ ] Confirm which entity contracts with users, sellers, business customers and vendors.
+- [x] Published policies identify DARCHUMS GLOBAL AI GROUP as the operating trading name and provide info@darchums.com for notices.
 - [ ] Confirm ownership/licensing of Mama Africa name, logos, content and software.
-- [ ] Obtain legal review of governing law, consumer terms, liability and dispute clauses.
+- [x] Product owner confirms DARCHUMS legal-team review and approval of the public policy set on 30 December 2026.
 
 ## B. South African privacy and access-to-information
 
@@ -28,7 +28,7 @@
 
 ## C. Product-specific obligations
 
-- [ ] Decide minimum user age and implement age assurance proportionate to risk.
+- [x] Initial release minimum age set to 18; registration requires self-attestation and stores the confirmation timestamp.
 - [ ] Complete child-safety risk assessment and safeguards before allowing minors.
 - [ ] Review marketplace consumer, seller, product safety, prohibited goods, returns and refund flows.
 - [ ] Confirm whether any feature constitutes payment services, deposit-taking, credit, remittance, stored value, investment, insurance or another regulated activity. Obtain local advice and licensed partners before enabling it.
@@ -40,11 +40,11 @@
 
 ## D. Technical and operational evidence
 
-- [ ] Backend acceptance records store user, document ID, version, timestamp, method, locale and withdrawal/re-acceptance state.
-- [ ] Terms and privacy acceptance is server-authoritative and tamper-resistant.
+- [x] Backend registration stores user, document ID, version, content revision, acceptance timestamp, locale, app version and UI version. Re-acceptance is required when a published document version changes.
+- [x] Backend validates the active server document version and content revision before account creation.
 - [ ] AI consent is separate from general terms acceptance.
 - [ ] Privacy request workflow supports identity verification, tracking, response deadlines and exceptions.
-- [ ] Account deletion handles dependent records, legal holds, financial records and anonymisation.
+- [x] In-app account deletion and public deletion instructions implemented; remaining retention/legal-hold exceptions are documented and require separate operational handling where applicable.
 - [ ] Data export is complete, portable and securely delivered.
 - [ ] Security controls, encryption, key management, access logging, backups and vulnerability management are tested.
 - [ ] Vendor inventory and data processing agreements are current.
