@@ -1,3 +1,8 @@
+---
+title: "Community Standards"
+permalink: /community-standards/
+---
+
 # Mama Africa — Community Standards
 
 **Document ID:** MA-COMMUNITY  
