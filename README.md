@@ -1,7 +1,7 @@
 # Mama Africa Legal & Compliance
 
 **Product:** Mama Africa — One Mother. One People. One Africa.  
-**Proposed operator:** DARCHUMS GLOBAL AI GROUP  
+**Operator trading name:** DARCHUMS GLOBAL AI GROUP (not a separate registered legal entity)  
 **Repository:** https://github.com/Dax2016/MamaAfrica-legal  
 **Status:** Public policy set approved by DARCHUMS legal team on 30 December 2026  
 **Policy baseline:** 30 December 2026  
@@ -17,19 +17,11 @@ The product owner has confirmed that the public policy set has been reviewed and
 
 Public policies are versioned in `public/`. Technical controls, country-specific requirements and regulated-feature enablement are tracked separately in `docs/RELEASE-GATES.md`; internal policy approval does not by itself certify that every feature or country-specific control is implemented.
 
-## Operator identity — verification required
+## Operator identity
 
-The product owner has identified **DARCHUMS GLOBAL AI GROUP** as the intended operating and contracting name. Before publication, confirm and complete:
+The operator is identified for Mama Africa as **DARCHUMS GLOBAL AI GROUP**, a trading name and not a separate registered legal entity. No company registration number or incorporated status is claimed for this trading name. Contractual, support and privacy notices may be sent to **info@darchums.com**.
 
-- Registered legal name and legal form (company, close corporation, partnership, sole proprietor or other).
-- Country and place of registration; registration number, if applicable.
-- Registered and principal business addresses.
-- Address for service of legal documents.
-- Public telephone number, support email and privacy contact email.
-- Information Officer and Deputy Information Officer details, where applicable, and registration status.
-- Whether another group company, affiliate or third party is actually the contracting party, responsible party/controller, marketplace supplier or payment provider.
-
-Do not invent or infer any of these particulars.
+Do not invent a registration number, registered office, telephone number or separate contracting company. If a specific jurisdiction requires additional operator or Information Officer particulars, update the public notices with verified details before enabling the affected activity in that jurisdiction.
 
 ## Repository structure
 
@@ -45,7 +37,7 @@ Every public document must have a stable identifier, version, approval date, eff
 
 The reviewed application branch includes account registration and login, profiles, country and language preferences, interests, community posts, reactions, groups, direct messages, user blocking, business profiles, marketplace and opportunity modules, and an AI gateway configured to select an OpenAI or Gemini provider. The AI gateway checks versioned AI consent and records usage metadata. These facts do not prove that every module is generally available or that every operational control is complete.
 
-The public privacy notice intentionally does not name hosting, analytics, payment, advertising or messaging vendors until the actual production inventory, contracts, processing locations and data flows have been verified.
+The public privacy notice identifies current provider categories for AWS infrastructure, OpenAI and Google Gemini AI processing, GitHub/GitHub Pages policy hosting and Cloudflare DNS. The production account configuration, subprocessors, processing locations and actual data flows must continue to be checked as the service evolves.
 
 ## Legal reference starting points
 
