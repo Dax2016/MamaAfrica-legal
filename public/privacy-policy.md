@@ -1,7 +1,7 @@
 # Mama Africa — Privacy Policy
 
 **Document ID:** MA-PRIVACY  
-**Version:** 1.0  
+**Version:** 1.1  
 **Status:** Approved by DARCHUMS legal team — effective 30 December 2026  
 **Operator trading name:** DARCHUMS GLOBAL AI GROUP (not a separate registered legal entity)  
 **Effective date:** 30 December 2026  
@@ -34,7 +34,7 @@ Depending on the feature you use, the information may include:
 
 We do not intentionally request identity numbers, precise location, biometric information, health information, financial account credentials or other sensitive information unless a clearly described feature requires it and an appropriate legal basis and safeguards are in place. Do not post sensitive information publicly.
 
-**Before publication:** engineering must complete the data inventory, including exact fields, telemetry, logs, SDKs, crash reporting, analytics, push notification tokens, uploads, backups and vendor-side records. Remove any category above that is not collected and add any category that is.
+Mama Africa reviews the production data inventory as features and infrastructure change. This includes account and profile fields, posts and messages, uploaded media, AI request metadata, authentication/session records, security events, application diagnostics, backups and vendor-side processing. We do not represent optional analytics or advertising SDKs as active unless they are enabled in the production build.
 
 ## 4. Why we use information
 
@@ -60,7 +60,7 @@ The AI gateway checks for a current, versioned AI consent before generating a re
 
 Do not submit confidential business information, passwords, payment credentials or another person's sensitive information unless specifically authorised and the feature notice permits it. AI output can be wrong and should be checked.
 
-Before production, confirm with each provider and in the actual account configuration: whether prompts/responses are retained; whether they are used for model training; subprocessors; regional processing; abuse monitoring; deletion controls; contractual data protection terms; and any onward transfers. Do not promise zero retention or no training unless contractually and technically verified.
+Provider-specific prompt retention, model-training use, subprocessors, regional processing, abuse monitoring and deletion controls are governed by the provider's then-current terms and the account configuration. Mama Africa sends a request only to the provider selected for that request; it does not silently send the same prompt to a second provider as fallback. Do not submit sensitive personal information to AI features.
 
 ## 6. When we share information
 
@@ -74,7 +74,7 @@ We may disclose the minimum information reasonably necessary to:
 
 We do not sell personal information as a business model. This statement does not mean that no information is disclosed to service providers or recipients when needed to operate the Services.
 
-**Vendor list and recipient categories must be completed from the production vendor inventory before publication.**
+Current service-provider categories include: Amazon Web Services for API hosting and database infrastructure; OpenAI and Google Gemini when the user-selected AI provider is enabled for a request; GitHub for source and policy repository hosting; GitHub Pages for public policy pages; and Cloudflare for domain DNS services. Provider configuration and the services actually enabled may change. We update this notice when a material provider or processing purpose changes.
 
 ## 7. International transfers
 
@@ -86,7 +86,7 @@ For South Africa, transfers must be assessed under POPIA section 72. Other count
 
 We keep personal information only for as long as reasonably necessary for the purpose for which it was collected, including account operation, safety, legal obligations, dispute resolution and legitimate recordkeeping. Retention varies by category.
 
-The final Policy must link to a published retention schedule or provide meaningful category-specific periods. Engineering and legal must set and implement periods for accounts, sessions, messages, posts, reports, marketplace records, AI metadata, backups, security logs and legal holds. Deletion from the user interface does not necessarily mean immediate deletion from immutable backups or records we must retain by law; any exception must be explained and limited.
+Retention depends on the record category and purpose. Account and user-generated content is retained while the account remains active, unless removed earlier by the user or moderation. Authentication sessions expire after the configured session lifetime and are revoked on logout or account deletion. AI usage metadata is retained only to operate, secure and account for AI features and is removed with the account when deletion is completed. Account deletion removes the user's platform records from the primary application database and associated media files managed by the application. Encrypted infrastructure backups and security records may persist until their normal rotation or expiry; they are not restored or used except for recovery, security or legal purposes. Records required by law or needed to resolve a legal claim may be retained for that limited purpose.
 
 ## 9. Security
 
@@ -108,7 +108,7 @@ The web service may use strictly necessary storage and, if enabled, analytics, p
 
 ## 12. Children
 
-The initial release is intended for adults aged 18 or older pending a confirmed product decision. We do not intend to knowingly collect children's personal information through an adult-only service. If we discover that a child has created an account contrary to the eligibility rule, we will take appropriate steps, which may include restricting the account and deleting information where lawful and appropriate.
+The initial release is limited to adults aged 18 or older. Registration requires users to confirm that they meet this age threshold. Mama Africa does not request a date of birth solely for this self-attestation. If we discover that a child has created an account contrary to the eligibility rule, we will take appropriate steps, which may include restricting the account and deleting information where lawful and appropriate.
 
 If Mama Africa later serves minors, this Policy and the product must be redesigned for the relevant country's age, parental-authorisation, best-interests, age-assurance and safeguarding requirements before launch.
 
@@ -126,4 +126,4 @@ Proposed responsible party: DARCHUMS GLOBAL AI GROUP
 Operator trading name: DARCHUMS GLOBAL AI GROUP (not a separate registered legal entity)  
 Privacy and support contact: info@darchums.com
 
-**Document history:** Version 1.0 — approved by the DARCHUMS legal team for publication on 30 December 2026. Operational vendor, retention and transfer details are maintained and updated as the production service evolves.
+**Document history:** Version 1.0 — approved by the DARCHUMS legal team on 30 December 2026. Version 1.1 — updated on 30 December 2026 to describe age attestation, current provider categories and account-deletion handling.
