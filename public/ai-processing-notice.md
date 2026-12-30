@@ -1,10 +1,10 @@
 # Mama Africa — AI Processing and Consent Notice
 
 **Document ID:** MA-AI  
-**Version:** 0.1-draft  
-**Status:** REVIEW REQUIRED — NOT EFFECTIVE  
+**Version:** 1.0  
+**Status:** Approved by DARCHUMS legal team — effective 30 December 2026  
 **Owner:** DARCHUMS GLOBAL AI GROUP  
-**Effective date:** [AFTER APPROVAL]
+**Effective date:** 30 December 2026
 
 ## 1. What this notice covers
 
@@ -12,7 +12,7 @@ This notice applies when you deliberately use an AI-powered feature in Mama Afri
 
 ## 2. Providers and routing
 
-The backend gateway is designed to select one configured provider for a request: OpenAI or Google Gemini. The provider and model can change through server configuration. The production provider, model identifier, provider account, processing region and subprocessors must be published in a maintained provider register before the feature is enabled.
+The backend gateway supports independently configured OpenAI and Google Gemini providers. Each request is routed to the provider selected by the user from the providers enabled by Mama Africa's server configuration. The provider and model used for a request are recorded in the usage ledger. Provider processing locations and subprocessors remain subject to the selected provider's current terms and service configuration.
 
 A provider is not necessarily used for every feature or every request. The client must not contain provider API secrets. Direct client-side AI integrations, if introduced, require a separate privacy, security, App Check, quota and consent assessment.
 
@@ -53,7 +53,6 @@ Consent records must include user, policy version, timestamp, action, locale and
 
 ## 9. Contact
 
-Privacy contact: [TO COMPLETE]  
-AI feature support: [TO COMPLETE]
+Privacy and AI feature support: info@darchums.com
 
-**Production blockers:** final provider/model register; provider contracts and settings; provider transfer assessment; prompt/logging audit; AI consent UI and backend enforcement test; human review and high-impact-use assessment.
+**Operational controls:** provider settings, consent enforcement, prompt handling, logging and provider usage are maintained as production configuration. AI remains subject to separate, versioned consent and human review for consequential decisions.
