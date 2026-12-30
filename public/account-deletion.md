@@ -1,3 +1,8 @@
+---
+title: "Mama Africa Account Deletion"
+permalink: /account-deletion/
+---
+
 # Mama Africa — Account Deletion
 
 **Document ID:** MA-ACCOUNT-DELETION  
