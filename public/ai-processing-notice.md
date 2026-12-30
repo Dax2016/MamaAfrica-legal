@@ -1,3 +1,8 @@
+---
+title: "AI Processing Notice"
+permalink: /ai-processing-notice/
+---
+
 # Mama Africa — AI Processing and Consent Notice
 
 **Document ID:** MA-AI  
