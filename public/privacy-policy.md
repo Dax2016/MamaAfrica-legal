@@ -122,7 +122,7 @@ We will publish the current version, version number and effective date. For mate
 
 ## 15. Contact details
 
-Proposed responsible party: DARCHUMS GLOBAL AI GROUP  
+Operator trading name: DARCHUMS GLOBAL AI GROUP  
 Operator trading name: DARCHUMS GLOBAL AI GROUP (not a separate registered legal entity)  
 Privacy and support contact: info@darchums.com
 
