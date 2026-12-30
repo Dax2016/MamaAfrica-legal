@@ -3,8 +3,8 @@
 **Product:** Mama Africa — One Mother. One People. One Africa.  
 **Proposed operator:** DARCHUMS GLOBAL AI GROUP  
 **Repository:** https://github.com/Dax2016/MamaAfrica-legal  
-**Status:** Initial legal and compliance working drafts — NOT APPROVED FOR PRODUCTION OR LEGAL RELIANCE  
-**Draft baseline:** 29 December 2026  
+**Status:** Public policy set approved by DARCHUMS legal team on 30 December 2026  
+**Policy baseline:** 30 December 2026  
 **Initial jurisdictional baseline:** Republic of South Africa, with additional country schedules required before launch in each market.
 
 ## Purpose
@@ -13,9 +13,9 @@ This repository is the controlled source of truth for Mama Africa's public legal
 
 ## Important status notice
 
-These materials are structured working drafts prepared from the product and repository information available at the draft date. They are not legal advice, are not a legal opinion, and have not been reviewed or approved by qualified counsel. They must not be represented as proof of compliance.
+The product owner has confirmed that the public policy set has been reviewed and approved by the DARCHUMS legal team. This internal approval is not represented as an external legal opinion or a certification of regulatory compliance. Public documents identify DARCHUMS GLOBAL AI GROUP as a trading name, not as a separate registered legal entity.
 
-**Do not publish as effective policies, require users to accept them, or launch a regulated feature until the release blockers in `docs/RELEASE-GATES.md` have been resolved and the relevant documents have been reviewed by qualified legal counsel in each applicable jurisdiction.**
+Public policies are versioned in `public/`. Technical controls, country-specific requirements and regulated-feature enablement are tracked separately in `docs/RELEASE-GATES.md`; internal policy approval does not by itself certify that every feature or country-specific control is implemented.
 
 ## Operator identity — verification required
 
@@ -41,7 +41,7 @@ Do not invent or infer any of these particulars.
 
 Every public document must have a stable identifier, version, approval date, effective date, language, change history and accessible archived version. The application must store the exact document version accepted by each user. Material changes must trigger a legally reviewed re-acceptance process where required.
 
-## Product and implementation facts used in these drafts
+## Product and implementation facts
 
 The reviewed application branch includes account registration and login, profiles, country and language preferences, interests, community posts, reactions, groups, direct messages, user blocking, business profiles, marketplace and opportunity modules, and an AI gateway configured to select an OpenAI or Gemini provider. The AI gateway checks versioned AI consent and records usage metadata. These facts do not prove that every module is generally available or that every operational control is complete.
 
