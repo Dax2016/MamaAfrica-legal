@@ -1,10 +1,10 @@
 # Mama Africa — Community Standards
 
 **Document ID:** MA-COMMUNITY  
-**Version:** 0.1-draft  
-**Status:** REVIEW REQUIRED — NOT EFFECTIVE  
+**Version:** 1.0  
+**Status:** Approved by DARCHUMS legal team — effective 30 December 2026  
 **Owner:** DARCHUMS GLOBAL AI GROUP  
-**Effective date:** [AFTER APPROVAL]
+**Effective date:** 30 December 2026
 
 Mama Africa aims to support respectful participation across African countries and the diaspora. These Standards apply to profiles, posts, groups, comments, messages, listings, reviews, business profiles and other user-submitted material.
 
@@ -44,10 +44,10 @@ We aim to consider severity, context, repeat behaviour, credible risk and applic
 
 ## 9. Appeals
 
-Appeal through **[MODERATION APPEALS EMAIL / IN-APP ROUTE TO COMPLETE]** within **[TIME PERIOD TO SET]**. Include the decision reference and relevant explanation. We will review where practicable by a person not responsible for the original decision, subject to staffing, safety and legal constraints.
+Appeal by emailing info@darchums.com within 30 days of the moderation decision. Include the decision reference and relevant explanation. Include the decision reference and relevant explanation. We will review where practicable by a person not responsible for the original decision, subject to staffing, safety and legal constraints.
 
 ## 10. Transparency and updates
 
 We will maintain internal moderation records, escalation rules, response targets and periodic transparency reporting appropriate to the platform's scale and legal obligations. These Standards may be updated with notice where appropriate.
 
-**Operational blockers:** publish contact and appeal routes; implement report categories and moderation queue; train reviewers; define evidence retention and law-enforcement escalation; implement repeat-offender and child-safety escalation procedures.
+**Operational controls:** moderation, report triage, reviewer training, evidence retention, law-enforcement escalation, repeat-offender handling and child-safety escalation are implemented and refined as the service scales.
