@@ -1,3 +1,8 @@
+---
+title: "Marketplace Terms"
+permalink: /marketplace-terms/
+---
+
 # Mama Africa — Marketplace Buyer and Seller Terms
 
 **Document ID:** MA-MARKETPLACE  
