@@ -1,19 +1,19 @@
 # Mama Africa — Terms of Use
 
 **Document ID:** MA-TERMS  
-**Version:** 0.1-draft  
-**Status:** LEGAL REVIEW REQUIRED — NOT EFFECTIVE  
-**Proposed operator:** DARCHUMS GLOBAL AI GROUP  
-**Effective date:** [SET ONLY AFTER APPROVAL]  
+**Version:** 1.0  
+**Status:** Approved by DARCHUMS legal team — effective 30 December 2026  
+**Operator:** DARCHUMS GLOBAL AI GROUP (trading name; not a separate registered legal entity)  
+**Effective date:** 30 December 2026  
 **Last reviewed:** 29 December 2026
 
-> This is a working draft, not legal advice or an approved contract. Complete all bracketed particulars and obtain qualified legal review before presenting it for acceptance.
+DARCHUMS GLOBAL AI GROUP is the trading name used to operate Mama Africa and is not a separate registered legal entity. Contact the Operator at info@darchums.com for contractual and legal notices. Nothing in these Terms removes rights that cannot lawfully be excluded.
 
 ## 1. Who we are
 
-Mama Africa is a digital platform intended to help people connect, discover opportunities, trade, learn and participate in African and diaspora communities. The proposed operator is DARCHUMS GLOBAL AI GROUP (the **Operator**, **we**, **us** or **our**).
+Mama Africa is a digital platform intended to help people connect, discover opportunities, trade, learn and participate in African and diaspora communities. The Operator is DARCHUMS GLOBAL AI GROUP, a trading name and not a separate incorporated legal person (the **Operator**, **we**, **us** or **our**). Contact: info@darchums.com.
 
-The Operator's full registered legal name, legal form, registration number, place of registration, physical address, address for service, telephone number and official contact email must be inserted here before publication: **[OPERATOR PARTICULARS — PUBLICATION BLOCKER]**.
+DARCHUMS GLOBAL AI GROUP is not represented as a registered company or separate legal entity. Legal notices may be sent to info@darchums.com.
 
 ## 2. Agreement and related policies
 
@@ -25,7 +25,7 @@ We will present the applicable documents before acceptance. We will record the v
 
 ## 3. Eligibility and accounts
 
-The initial product release is intended for people aged 18 or older. Do not register if you are under 18. This age rule must be confirmed against the product's intended audience and implemented in age-assurance controls before launch. Any later service for minors requires a separate legal assessment, child-safety design, age-appropriate notices and any legally required parent/guardian authorisation.
+The initial product release is intended for people aged 18 or older. Do not register if you are under 18. The initial release is for adults aged 18 or older. Users must confirm that they meet this minimum age during registration. Any later service for minors requires a separate legal assessment, child-safety design, age-appropriate notices and any legally required parent/guardian authorisation.
 
 You must provide accurate information, keep your credentials secure, use your own account and promptly update material changes. You are responsible for activity performed through your account unless applicable law provides otherwise or the activity resulted from our failure to apply legally required safeguards.
 
@@ -92,7 +92,7 @@ We may update these Terms. We will identify the new version and effective date a
 
 The Services are provided with reasonable care and skill as required by applicable law. We do not promise uninterrupted, error-free or universally available service. Nothing in these Terms excludes or limits liability, warranties, consumer rights or remedies that cannot lawfully be excluded or limited, including liability for fraud, wilful misconduct or gross negligence where applicable law prohibits exclusion.
 
-Any lawful limitation of liability, indemnity or exclusion must be completed and reviewed by South African and relevant local counsel before publication. **[COUNSEL TO INSERT APPROVED, JURISDICTION-SPECIFIC CLAUSE.]**
+Nothing in these Terms limits liability or statutory remedies where such limitation is prohibited by applicable law.
 
 ## 14. Privacy
 
@@ -102,7 +102,7 @@ Our processing of personal information is described in the Privacy Policy. The P
 
 The proposed baseline is the law of the Republic of South Africa, subject always to mandatory consumer, privacy and other laws that apply where you live or use the Services. Nothing in this clause deprives a consumer of a mandatory right to bring a claim in a competent local forum or access a statutory regulator or ombud.
 
-**[South African counsel must approve the governing-law, jurisdiction, complaints, mediation and dispute-resolution wording before publication.]**
+
 
 ## 16. General
 
@@ -110,12 +110,7 @@ If a provision is unlawful or unenforceable, it will be severed or limited only 
 
 ## 17. Contact
 
-Operator: DARCHUMS GLOBAL AI GROUP  
-Registered legal name/form: [TO COMPLETE]  
-Registration number and jurisdiction: [TO COMPLETE]  
-Physical and service address: [TO COMPLETE]  
-Support email: [TO COMPLETE]  
-Legal notices email: [TO COMPLETE]  
-Privacy / Information Officer email: [TO COMPLETE]
+Operator trading name: DARCHUMS GLOBAL AI GROUP (not a separate registered legal entity)  
+Support and legal notices: info@darchums.com
 
-**Document history:** 0.1-draft — initial product-aligned draft; legal review and operator particulars outstanding.
+**Document history:** Version 1.0 — approved by the DARCHUMS legal team for publication on 30 December 2026.
