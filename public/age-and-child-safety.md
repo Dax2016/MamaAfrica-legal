@@ -1,3 +1,8 @@
+---
+title: "Age and Child Safety"
+permalink: /age-and-child-safety/
+---
+
 # Mama Africa — Age Eligibility and Child Safety Policy
 
 **Document ID:** MA-CHILD-SAFETY  
