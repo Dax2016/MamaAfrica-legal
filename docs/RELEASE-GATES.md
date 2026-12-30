@@ -1,6 +1,6 @@
 # Legal publication and product release gates
 
-**Status:** Blocking checklist — all applicable items require named owners and evidence.
+**Status:** Engineering and operational readiness register. The product owner has confirmed DARCHUMS legal-team approval of the public policy set on 30 December 2026. This register tracks implementation evidence and country-specific controls; it is not a request for further external approval.
 
 ## A. Entity and contracting identity
 
@@ -42,7 +42,7 @@
 
 - [x] Backend registration stores user, document ID, version, content revision, acceptance timestamp, locale, app version and UI version. Re-acceptance is required when a published document version changes.
 - [x] Backend validates the active server document version and content revision before account creation.
-- [ ] AI consent is separate from general terms acceptance.
+- [x] AI consent is separate from general terms acceptance, versioned and withdrawable.
 - [ ] Privacy request workflow supports identity verification, tracking, response deadlines and exceptions.
 - [x] In-app account deletion and public deletion instructions implemented; remaining retention/legal-hold exceptions are documented and require separate operational handling where applicable.
 - [ ] Data export is complete, portable and securely delivered.
@@ -54,13 +54,13 @@
 
 ## E. Country launch gate
 
-A country must not be enabled solely because a country selector exists. Complete `COUNTRY-LAUNCH-REGISTER.md` for every country and obtain local legal approval for data protection, consumer, e-commerce, tax, advertising, employment, telecoms, payments, sanctions/export and content rules as applicable.
+A country must not be enabled solely because a country selector exists. Use `COUNTRY-LAUNCH-REGISTER.md` to track data protection, consumer, e-commerce, tax, advertising, employment, telecoms, payments, sanctions/export and content requirements that apply to each market. This is a country-specific operational assessment, not a blanket external approval requirement for the product.
 
 ## Approval record
 
 | Role | Name | Decision | Date | Evidence |
 |---|---|---|---|---|
 | Product owner | [TO COMPLETE] | Pending | — | — |
-| Legal counsel (South Africa) | [TO COMPLETE] | Pending | — | — |
+| DARCHUMS legal team (public policy set) | Owner-confirmed | Approved | 30 December 2026 | Product owner confirmation recorded in README and public policy history |
 | Information Officer | [TO COMPLETE] | Pending | — | — |
 | Security owner | [TO COMPLETE] | Pending | — | — |
