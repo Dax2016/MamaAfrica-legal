@@ -60,7 +60,7 @@ A country must not be enabled solely because a country selector exists. Use `COU
 
 | Role | Name | Decision | Date | Evidence |
 |---|---|---|---|---|
-| Product owner | [TO COMPLETE] | Pending | — | — |
+| Product owner | DARCHUMS product owner (owner-confirmed) | Approved | 30 December 2026 | Product owner confirmation in this conversation and public policy history |
 | DARCHUMS legal team (public policy set) | Owner-confirmed | Approved | 30 December 2026 | Product owner confirmation recorded in README and public policy history |
 | Information Officer | [TO COMPLETE] | Pending | — | — |
 | Security owner | [TO COMPLETE] | Pending | — | — |
