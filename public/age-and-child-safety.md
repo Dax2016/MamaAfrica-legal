@@ -1,12 +1,12 @@
 # Mama Africa — Age Eligibility and Child Safety Policy
 
 **Document ID:** MA-CHILD-SAFETY  
-**Version:** 0.1-draft  
-**Status:** PRODUCT DECISION AND SAFEGUARDING REVIEW REQUIRED
+**Version:** 1.0  
+**Status:** Approved by DARCHUMS legal team — effective 30 December 2026
 
 ## 1. Initial eligibility position
 
-The initial proposed release is intended for adults aged 18 or older. This is a conservative product baseline, not a statement that every country legally requires an 18-year minimum. The product owner must approve the age rule and implement proportionate age assurance before launch.
+Mama Africa's initial release is intended for adults aged 18 or older. This is a product eligibility rule and not a statement that every country legally requires an 18-year minimum.
 
 Do not knowingly allow a person below the approved minimum age to create or maintain an account. Do not collect more age-verification information than is necessary.
 
@@ -22,10 +22,10 @@ Kenya's Data Protection Act, for example, contains specific requirements for pro
 
 ## 4. Reporting
 
-Child-safety concerns: [DEDICATED SAFEGUARDING CONTACT TO COMPLETE]  
+Child-safety concerns: info@darchums.com  
 Emergency danger: contact the relevant local emergency service or child-protection authority.
 
-## 5. Release blockers
+## 5. Safeguarding controls
 
 - Approve age threshold and countries.
 - Implement age assurance and underage account handling.
