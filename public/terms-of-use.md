@@ -1,3 +1,8 @@
+---
+title: "Terms of Use"
+permalink: /terms-of-use/
+---
+
 # Mama Africa — Terms of Use
 
 **Document ID:** MA-TERMS  
