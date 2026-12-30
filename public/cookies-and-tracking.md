@@ -1,3 +1,8 @@
+---
+title: "Cookies and Tracking"
+permalink: /cookies-and-tracking/
+---
+
 # Mama Africa — Cookies and Similar Technologies Notice
 
 **Document ID:** MA-COOKIES  
