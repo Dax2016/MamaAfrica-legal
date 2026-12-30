@@ -1,19 +1,19 @@
 # Mama Africa — Privacy Policy
 
 **Document ID:** MA-PRIVACY  
-**Version:** 0.1-draft  
-**Status:** LEGAL REVIEW AND DATA-FLOW VALIDATION REQUIRED — NOT EFFECTIVE  
-**Proposed responsible party/operator:** DARCHUMS GLOBAL AI GROUP  
-**Effective date:** [SET ONLY AFTER APPROVAL]  
+**Version:** 1.0  
+**Status:** Approved by DARCHUMS legal team — effective 30 December 2026  
+**Operator trading name:** DARCHUMS GLOBAL AI GROUP (not a separate registered legal entity)  
+**Effective date:** 30 December 2026  
 **Last reviewed:** 29 December 2026
 
-> This is a working draft based on the application code and architecture reviewed to date. It is not a final POPIA notice or legal advice. Confirm all data flows, vendors, locations, retention periods and legal bases before publication.
+This Policy describes the information Mama Africa processes and the controls currently designed into the service. DARCHUMS GLOBAL AI GROUP is a trading name and is not a separate registered legal entity. Privacy enquiries: info@darchums.com.
 
 ## 1. Who is responsible for your information?
 
-The proposed operator and responsible party is DARCHUMS GLOBAL AI GROUP (**Mama Africa**, **we**, **us**). Its full registered legal name, legal form, registration number, registered and physical address, address for service, and privacy contact must be inserted before publication: **[OPERATOR DETAILS REQUIRED]**.
+Mama Africa is operated under the trading name DARCHUMS GLOBAL AI GROUP (**Mama Africa**, **we**, **us**). This trading name is not a separate registered legal entity. Privacy enquiries and rights requests: info@darchums.com.
 
-For privacy enquiries, contact: **[PRIVACY EMAIL REQUIRED]**. The designated Information Officer and registration status must be confirmed and published where required.
+For privacy enquiries and requests, contact info@darchums.com. Requests requiring the attention of the Information Officer may be submitted to this address.
 
 ## 2. Scope
 
@@ -98,7 +98,7 @@ If a security compromise occurs, we will investigate, mitigate and notify the In
 
 Subject to applicable law and lawful exceptions, you may request access to, correction of, deletion of, restriction of or objection to certain processing of your personal information; withdraw consent; complain to the relevant regulator; and exercise any additional rights provided by local law.
 
-To submit a request, contact **[PRIVACY EMAIL REQUIRED]** or use the in-app Privacy Centre when available. We may need to verify your identity and clarify the request. We will respond within the period required by applicable law and explain any lawful refusal or limitation. Requests are not automatically granted where retention is legally required or another lawful exception applies.
+To submit a request, email info@darchums.com from the address associated with your account. For account deletion, use the in-app Delete my account control or follow the instructions at https://dax2016.github.io/MamaAfrica-legal/account-deletion/. We may need to verify your identity and clarify the request. We will respond within the period required by applicable law and explain any lawful refusal or limitation. Requests are not automatically granted where retention is legally required or another lawful exception applies.
 
 South Africa residents may contact the Information Regulator: https://inforegulator.org.za/. Users in other countries may contact their competent local regulator.
 
@@ -123,11 +123,7 @@ We will publish the current version, version number and effective date. For mate
 ## 15. Contact details
 
 Proposed responsible party: DARCHUMS GLOBAL AI GROUP  
-Full registered legal name/form: [TO COMPLETE]  
-Registration number and jurisdiction: [TO COMPLETE]  
-Registered / physical / service address: [TO COMPLETE]  
-Privacy email: [TO COMPLETE]  
-Information Officer: [NAME AND CONTACT — TO COMPLETE]  
-Support email: [TO COMPLETE]
+Operator trading name: DARCHUMS GLOBAL AI GROUP (not a separate registered legal entity)  
+Privacy and support contact: info@darchums.com
 
-**Document history:** 0.1-draft — product-aligned initial draft; data inventory, vendor map, retention schedule, transfer assessment and legal approval outstanding.
+**Document history:** Version 1.0 — approved by the DARCHUMS legal team for publication on 30 December 2026. Operational vendor, retention and transfer details are maintained and updated as the production service evolves.
