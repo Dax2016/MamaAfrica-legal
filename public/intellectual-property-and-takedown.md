@@ -1,8 +1,8 @@
 # Mama Africa — Intellectual Property and Notice-and-Takedown Policy
 
 **Document ID:** MA-IP  
-**Version:** 0.1-draft  
-**Status:** LEGAL REVIEW REQUIRED
+**Version:** 1.0  
+**Status:** Approved by DARCHUMS legal team — effective 30 December 2026
 
 ## 1. Respect for rights
 
@@ -14,7 +14,7 @@ Users retain ownership of their lawful content, subject to the limited operation
 
 ## 3. Notice
 
-A rights holder or authorised representative may submit a notice to **[IP NOTICE EMAIL REQUIRED]** containing:
+A rights holder or authorised representative may submit a notice to **info@darchums.com** containing:
 - claimant's name and contact details;
 - identification and location of the allegedly infringing material;
 - identification of the protected work or right;
@@ -31,7 +31,7 @@ We may acknowledge, assess, restrict access to or remove material, notify the up
 
 ## 5. Counter-notice and repeat infringement
 
-A user may challenge a decision at **[APPEAL EMAIL / PROCESS REQUIRED]** with an explanation and evidence of authorisation or mistake. Repeated or serious infringement may lead to account restrictions or termination, subject to law and fair process.
+A user may challenge a decision at **info@darchums.com** with an explanation and evidence of authorisation or mistake. Repeated or serious infringement may lead to account restrictions or termination, subject to law and fair process.
 
 ## 6. No waiver
 
